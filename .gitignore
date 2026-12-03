@@ -1,0 +1,29 @@
+# ============================================================
+# Calculadora de iniciativas: archivos que NUNCA se suben a git
+# ============================================================
+
+# --- Secretos: variables de entorno y claves ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# --- Carpetas de datos reales (en cualquier nivel del proyecto) ---
+# La app solo usa cifras ficticias. Si alguien guarda datos reales
+# de clientes o del banco, deben vivir en una de estas carpetas.
+datos/
+datos-reales/
+datos_reales/
+data/
+real-data/
+real_data/
+privado/
+confidencial/
+*-real/
+*_real/
+
+# --- Archivos del sistema y del editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
